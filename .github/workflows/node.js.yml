@@ -13,7 +13,12 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
-
+    permissions:
+    # Required to allow actions/checkout to clone the repository onto the runner
+    contents: read
+    # Required to allow the vitest coverage action to write a comment into the pull request
+    pull-requests: write
+  # ... rest of the node.js.yml
     strategy:
       matrix:
         node-version: [22.x, 20.x]
@@ -36,3 +41,5 @@ jobs:
       # Only works if you set `reportOnFailure: true` in your vite config as specified above
       if: always() 
       uses:  davelosert/vitest-coverage-report-action@v2
+      with:
+        vite-config-path: vite.config.ts
