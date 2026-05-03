@@ -15,4 +15,9 @@ Then add the lines to include the test to the node.js yaml action file. Use the 
 Add the build name. 
 Add Permissions, be careful to indent the contents and pull-requests line.
 
+Remove the matrix strategy block  and change the node version from a variable to 22.x
+
+Save. 
+
+Go ./src/main.tsx and make a change. In the terminal create a new branch git checkout -b my-feature
 
