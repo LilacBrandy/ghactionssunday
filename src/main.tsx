@@ -11,8 +11,7 @@ const Global = createGlobalStyle`
 
 const container = document.getElementById("root");
 const root = createRoot(container!);
-// Adding comment for pull request. More
-root.render(
+// Adding comment for pull request. 
   <React.StrictMode>
     <Global />
     <App />
