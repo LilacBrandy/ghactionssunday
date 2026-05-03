@@ -4,8 +4,11 @@ Use the web editor for step 1 code edits and sctions runs.
 For step 2, open a codespace to check the application. 
 
 Step 2. Return to the web editor for step 2 - choosing a new action from the marketplace. 
-Update the node version to include 24.x - remove 18 and 20. Update the action/checkout version to 5.
+Update the node version to include 22.x - remove 18. Update the action/checkout version to 5.
 
-This action is setting up node on the runner. This will serve our application pre-requisites.
+This action is setting up node on the runner. This will serve our application pre-requisites. Note that it now runs on push or pull request. 
 
-Step 3. 
+Step 3. Open the Marketplace. https://github.com/marketplace?category=&query=&type=actions&verification=
+
+Add the snippet to vite.config.js
+Then add the lines to include the test to the node.js yaml action file. 
