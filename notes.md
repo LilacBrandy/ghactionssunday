@@ -11,4 +11,8 @@ This action is setting up node on the runner. This will serve our application pr
 Step 3. Open the Marketplace. https://github.com/marketplace?category=&query=&type=actions&verification=
 
 Review vite.config.js - show that the required data is already there. 
-Then add the lines to include the test to the node.js yaml action file. 
+Then add the lines to include the test to the node.js yaml action file. Use the lines from the repo instructions instead of the marketplace. 
+Add the build name. 
+Add Permissions, be careful to indent the contents and pull-requests line.
+
+
