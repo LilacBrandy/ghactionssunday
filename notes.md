@@ -15,9 +15,6 @@ Then add the lines to include the test to the node.js yaml action file. Use the 
 Add the build name. 
 Add Permissions, be careful to indent the contents and pull-requests line.
 
-Skip the optional steps for now - we can come back and do those last if we have time. 
-
-
 Remove the matrix strategy block  and change the node version from a variable to 22.x
 
 Save. 
@@ -25,5 +22,16 @@ Save.
 Go ./src/main.tsx and make a change. In the terminal create a new branch git checkout -b my-feature
 Commit and create a pull request - select yes to publish the branch remotely. 
 
+Skip the optional steps for now - we can come back and do those last if we have time. 
+
 Step 3. Packaging
+Spend some time in the marketplace reviewing the several docker options. 
+Select Docker Login and review the documentation. 
+Go back to the instructions and read through the package and publish block. 
+For the first run we will use GitHub container registry. 
+Make the changes to the yaml file while on a feature branch and create a pull request. 
+Once the PR is merged, check the action build. 
+Once its complete, go to the Code page and check there is a package listed on the right hand side. 
+
+
 
