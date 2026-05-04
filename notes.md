@@ -33,5 +33,20 @@ Make the changes to the yaml file while on a feature branch and create a pull re
 Once the PR is merged, check the action build. 
 Once its complete, go to the Code page and check there is a package listed on the right hand side. 
 
+Step 4. Security
+Talk about GH Advanced Security for a minute. 
+Go to the repo settings and: 
+Choose Advanced Security from the left menu.
+Click Enable for Dependency graph if it isn't already.
+Scroll down to the Code scanning section and click the Set up drop down within CodeQL Analysis. Select Advanced to create a dedicated workflow file.
+Review the workflow file and commit it to the main branch.
+
+Let the code scanning action complete.
+Go to the repo Security and Quality tab - check the code scanning section. 
+
+Now we will introduce a vulnerability. 
+In the terminal: 
+git fetch --all
+git checkout -b codeql-test
 
 
