@@ -20,4 +20,5 @@ Remove the matrix strategy block  and change the node version from a variable to
 Save. 
 
 Go ./src/main.tsx and make a change. In the terminal create a new branch git checkout -b my-feature
+Commit and create a pull request - select yes to publish the branch remotely. 
 
