@@ -8,11 +8,14 @@ Update the node version to include 22.x - remove 18. Update the action/checkout 
 
 This action is setting up node on the runner. This will serve our application pre-requisites. Note that it now runs on push or pull request. 
 
-Step 3. Open the Marketplace. https://github.com/marketplace?category=&query=&type=actions&verification=
+Step 2 cont... Open the Marketplace. https://github.com/marketplace?category=&query=&type=actions&verification=
 
 Review vite.config.js - show that the required data is already there. 
 Then add the lines to include the test to the node.js yaml action file. Use the lines from the repo instructions instead of the marketplace. 
 Add the build name. 
 Add Permissions, be careful to indent the contents and pull-requests line.
 
+Skip the optional steps for now - we can come back and do those last if we have time. 
+
+Step 3. Packaging
 
