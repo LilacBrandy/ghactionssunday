@@ -17,5 +17,13 @@ Add Permissions, be careful to indent the contents and pull-requests line.
 
 Skip the optional steps for now - we can come back and do those last if we have time. 
 
+
+Remove the matrix strategy block  and change the node version from a variable to 22.x
+
+Save. 
+
+Go ./src/main.tsx and make a change. In the terminal create a new branch git checkout -b my-feature
+Commit and create a pull request - select yes to publish the branch remotely. 
+
 Step 3. Packaging
 
