@@ -53,6 +53,22 @@ git checkout -b codeql-test
 Step 5. Deployment
 Use the Azure Self Service option. 
 For the package deployment step - add the following line to the end of the Publish and Package job
+
     outputs:
       container: ${{ steps.meta.outputs.tags }}
 
+
+After the deployment has completed and everyone has checked their web app, we can delete the resources. 
+To remove the resources in Azure created during this lab, follow the steps below:
+
+Navigate to the Azure portal.
+Click on Azure Active Directory and search for the service principal you created, then delete it.
+Locate the resource group, likely named something akin to rg-octocollector-staging, by clicking on Resource groups.
+Confirm that this is the resource group containing your container app.
+If everything looks correct, proceed to delete the resource group.
+
+Also, disable the existing workflow files by changing to:
+
+Runs
+on:
+  workflow_dispatch:
