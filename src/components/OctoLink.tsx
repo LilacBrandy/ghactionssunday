@@ -12,7 +12,7 @@ function sanitizeUrl(url: string) {
 //     return "about:blank";
 //   }
 //   return url;
-// }
+// 
 
 const OctoLink: FunctionComponent<OctoLinkProps> = ({
   href,
