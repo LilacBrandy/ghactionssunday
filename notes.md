@@ -50,3 +50,9 @@ git fetch --all
 git checkout -b codeql-test
 
 
+Step 5. Deployment
+Use the Azure Self Service option. 
+For the package deployment step - add the following line to the end of the Publish and Package job
+    outputs:
+      container: ${{ steps.meta.outputs.tags }}
+
